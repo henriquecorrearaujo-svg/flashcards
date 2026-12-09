@@ -1,0 +1,11 @@
+{
+  "name": "flashcards",
+  "version": "1.0.0",
+  "description": "App de flashcards com repetição espaçada. Funciona offline e guarda tudo no aparelho.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8000"
+  }
+}
